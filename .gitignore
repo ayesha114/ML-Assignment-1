@@ -1,0 +1,16 @@
+# Generated plot files (recreated when notebook is run)
+*.png
+
+# Executed notebook output copy
+*_executed.ipynb
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.env/
