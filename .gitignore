@@ -1,8 +1,12 @@
-# Generated plot files (recreated when notebook is run)
+# Generated plot files (recreated when notebooks are run)
 *.png
 
-# Executed notebook output copy
+# Executed notebook output copies
 *_executed.ipynb
+outputs/exec_*.ipynb
+
+# Pickle files generated at runtime (recreated by running notebooks in order)
+outputs/*.pkl
 
 # Jupyter notebook checkpoints
 .ipynb_checkpoints/
